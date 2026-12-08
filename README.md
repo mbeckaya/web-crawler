@@ -1,14 +1,16 @@
 # Web Crawler
 
-A Python Web Crawler for Automated Website Crawling &amp; Data Extraction.
+A Python Web Crawler for Automated Website Crawling & Data Extraction.
 
 **Status: 🛠️ In Progress**
 
 ## Roadmap
-- [ ] **test-website** – Build a test website using Flask and Jinja2 to provide sample pages and content for crawler testing.
+
+- [X] **test-website** – Build a test website using Flask and Jinja2 to provide sample pages and content for crawler testing.
 - [ ] **web** – Develop the Vue.js frontend with an interactive user interface for configuring and monitoring crawl operations.
 - [ ] **api** – Implement a FastAPI REST API to handle HTTP communication between the frontend and crawler.
 - [ ] **app** – Develop the Python crawler responsible for website crawling, page retrieval, and data extraction.
+- [ ] **docker** – Containerize each component individually and configure the multi-container environment using Docker Compose.
 
 ## Architecture
 
