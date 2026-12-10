@@ -1,3 +1,7 @@
+<script setup lang="ts">
+import Dashboard from "./components/Dashboard.vue";
+</script>
+
 <template>
-  <h1 class="bg-red-500 text-white">Hello Web Crawler</h1>
+  <Dashboard />
 </template>
