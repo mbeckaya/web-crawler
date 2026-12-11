@@ -1,6 +1,6 @@
 # Web Crawler
 
-A Python Web Crawler for Automated Website Crawling & Data Extraction.
+A full-stack web crawling application for automated website navigation, data extraction, and crawl management, built with Python, FastAPI, and Vue.js.
 
 **Status: 🛠️ In Progress**
 
