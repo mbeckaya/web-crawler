@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="{{ meta_description }}" />
+    <link rel="canonical" href="{{ link_canonical }}" />
+    <title>{{ title }}</title>
+  </head>
+  <body>
+    <header>
+      <p><a href="/">Northstar Digital</a></p>
+      <nav aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/about">About Us</a>
+      </nav>
+    </header>
+
+    <main>{% block content %}{% endblock %}</main>
+
+    <footer>
+      <p>Northstar Digital — an independent digital studio.</p>
+    </footer>
+  </body>
+</html>
