@@ -112,7 +112,7 @@ def save_domain_results(
 
 def main() -> None:
     websites = select_websites()
-    output_dir = Path(__file__).resolve().parent / "output"
+    output_dir = Path(__file__).resolve().parent.parent / "output"
 
     for origin, paths in websites.items():
         print("-" * 60)

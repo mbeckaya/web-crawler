@@ -103,7 +103,7 @@ python -m pip install -r target/requirements.txt
 From the project root, run:
 
 ```powershell
-python target/src/app.py
+python target/app/main.py
 ```
 
 The demo site is available at `http://127.0.0.1:5000`.
@@ -121,7 +121,7 @@ It provides:
 Start the crawler from the project root:
 
 ```powershell
-python -m crawler.main
+python -m crawler.app.main
 ```
 
 The application then asks you to choose:
@@ -150,7 +150,7 @@ The crawler saves all results to `crawler/output/crawl_results_<YYYYMMDD>_<HHMMS
 
 The crawler separates responsibilities into dedicated modules:
 
-- **CLI and Orchestration:** `crawler/main.py` validates configuration, requests `robots.txt`, queues paths, makes HTTP requests, and saves JSON results.
+- **CLI and Orchestration:** `crawler/app/main.py` validates configuration, requests `robots.txt`, queues paths, makes HTTP requests, and saves JSON results.
 - **URL Frontier:** `crawler/app/frontier/url_frontier.py` uses a FIFO queue and tracks seen URLs to avoid duplicates.
 - **robots.txt Parser:** `crawler/app/parser/robots_parser.py` extracts allow/disallow rules and crawl delay.
 - **HTML Parser:** `crawler/app/parser/html_parser.py` uses BeautifulSoup to extract page metadata and resolve relative links and image sources.
